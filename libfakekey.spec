@@ -9,7 +9,7 @@ Version:		0.3
 Release:		2
 Group:			System/Libraries
 License:		LGPLv2+
-URL:			https://www.yoctoproject.org/tools-resources/projects/matchbox
+URL:			https://web.archive.org/web/20250118213926/https://git.yoctoproject.org/libfakekey
 Source0:		https://github.com/veyon/libfakekey/archive/refs/tags/%{version}/%{name}-%{version}.tar.gz
 #Patch0:			libfakekey-0.1-ac.patch
 BuildRequires:	autoconf
